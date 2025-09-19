@@ -24,6 +24,22 @@ function actionFetchUrl2(btn) {
     console.log(jsonOutput)
 }
 
+
+async function actionFetchUrlText(btn) {
+    const url = inpUrl.value
+    console.log(url)
+    //const jsonOutput = await fetchAnyUrl(url)
+    const jsonOutput = await fetchAnyUrlText(url)
+    textArea.textContent = jsonOutput
+    console.log(jsonOutput)
+}
+
+function getKeysAndValuesFromObj(obj) {
+    const keys = Object.keys(obj)
+    return keys.map(key => `${key}`)
+}
+
+
 async function actionFetchUrl(btn) {
     const url = inpUrl.value
     console.log(url)
